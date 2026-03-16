@@ -1,10 +1,11 @@
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family: Arial, Helvetica, sans-serif;
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+   font-family: Arial, Helvetica, sans-serif;
 
 }
+
 html, body{
     height: 100vh;
 }
@@ -12,10 +13,12 @@ html, body{
 body{
     background:#f0f2f5;
 }
+
 .container-fluid{
     display: flex;
     height: 130vh;
 }
+
 .left{
     border-right: 1px solid rgb(194, 189, 189);
     border-bottom:2px solid rgb(194, 189, 189) ;
@@ -24,9 +27,11 @@ body{
     padding: 50px;
     position: relative;
 }
+
 .logo img{
     width: 50px;
 }
+
 .discription h1{
     margin-top: 200px;
     font-size:40px ;
@@ -34,13 +39,16 @@ body{
     font-weight:550 ;
     
 }
+
 .discription span{
     color: blue;
 }
+
 .hero-img img{
     width: 100%;
     max-width: 600px;
 }
+
 .hero-img{
     margin-top: -450px;
     margin-left: 120px;
@@ -100,6 +108,7 @@ body{
     cursor: pointer;
     margin-bottom: 50px;
 }
+
 .forgot-btn:hover{
     background-color: #ede4e4;
 }
@@ -118,9 +127,11 @@ body{
    cursor:pointer;
    margin-bottom:15px;
 }
+
 .create-btn:hover{
     background-color:#ede4e4;
 }
+
 .meta-logo img{
     width: 60px;
     text-align: center;
@@ -131,6 +142,7 @@ body{
 .footer-section{
     padding: 50px;
 }
+
 .footer-section a{
     color: grey;
     text-decoration: none;
@@ -138,6 +150,7 @@ body{
     margin-bottom: 10px;
     display: inline-block;
 }
+
 .footer-section p{
     color: grey;
 }
@@ -188,24 +201,30 @@ body{
     max-width: 600px;
     margin: auto;
 }
+
 .back-icon{
     font-weight: 100;
     font-size: 25px;
 }
+
 .back-icon a{
     color: grey;   
 }
+
 .meta-logo1 img{
     width: 80px;
    
 }
+
 .signup-tittle{
     font-weight: 500;
     font-size: 25px;
 }
+
 .signup-discription{
     font-size: 15px;
 }
+
 label{
     display: block;
     margin-top:15px;
@@ -213,17 +232,21 @@ label{
     font-size: 18px;
     font-weight:550;
 }
+
 .name-row{
     display:flex;
     gap:15px;
 }
+
 .name-row input:hover{
     border: 1px solid black;
 }
+
 .dob-row{
     display: flex;
     gap: 15px;
 }
+
 input, select{
     width:100%;
     padding:14px;
@@ -232,41 +255,60 @@ input, select{
     font-size:15px;
     background-color: white;
 }
+
 select{
     color: grey;
 }
+
 select:hover{
     border: 1px solid black;
 }
+
+select:focus{
+    border:2px solid blue ;
+    color: blue;
+}
+
 input:hover{
     border: 1px solid black;
 }
+
+input:focus::placeholder{
+    color: blue;
+}
+
 .info-text{
     font-size:16px;
     margin-top:8px;
     color:#444;
 }
+
 .info-text a {
      color: #1877f2;
      text-decoration: none;
      font-weight: 600;
 }
+
 .info-text a:hover{
     text-decoration: underline;
 }
+
 .term-text{
     font-size: 16px;
     color: #444;
     margin-top: 8px;
 }
+
 .term-text a{
     color: #1877f2;
     font-weight: 600;
     text-decoration: none;
 }
+
 .term-text a :hover{
     text-decoration: underline;
 }
+
 .submit-btn{
     width: 100%;
     padding: 12px;
@@ -278,6 +320,7 @@ input:hover{
     font-size: 18px;
     margin-bottom: 15px;
 }
+
 .login-btn-outline{
     width: 100%;
     padding: 12px;
@@ -287,6 +330,7 @@ input:hover{
     cursor: pointer;
     font-size:18px ;
 }
+
 .login-btn-outline:hover{
     background-color: #e7e6e6b5;
 }
@@ -295,6 +339,7 @@ input:hover{
 .signup-footer{
     padding: 100px;
 }
+
 .signup-footer a{
     color: grey;
     text-decoration: none;
@@ -302,6 +347,7 @@ input:hover{
     margin-bottom: 10px;
     display: inline-block;
 }
+
 .signup-footer p{
     color: grey;
 }
